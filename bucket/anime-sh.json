@@ -1,12 +1,12 @@
 {
-    "version": "0.2.93",
+    "version": "0.2.94",
     "description": "The terminal-native anime client - providers, mirrors and resolvers, handled for you.",
     "homepage": "https://github.com/Anime123450/anime-sh",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Anime123450/anime-sh/releases/download/v0.2.93/anime-sh-0.2.93-windows-x64.exe#/anime.exe",
-            "hash": "70a834104e99bfcbebd7fa16b80b92048c4ece5c004f0013f003fe1d6ad39af0"
+            "url": "https://github.com/Anime123450/anime-sh/releases/download/v0.2.94/anime-sh-0.2.94-windows-x64.exe#/anime.exe",
+            "hash": "0cf438e1bc8b4c14e39c256995f6dfb5a6a24fbb84c9e6f5fa2be9360ca822b3"
         }
     },
     "bin": [
